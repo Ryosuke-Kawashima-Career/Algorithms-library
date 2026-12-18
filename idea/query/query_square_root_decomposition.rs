@@ -1,6 +1,6 @@
 use proconio::{input, marker::Usize1};
 use std::io::{self, BufWriter, Write};
-// Typical CP Problem 83
+// Typical CP Problem 083
 // Q. Get the color of the node[x] and update the adjacent nodes' colors to color[y]
 // A. Identify the bottleneck cases(star-graph)
 fn main() {
